@@ -1,0 +1,6 @@
+patient,status,sample,lane,fastq_1,fastq_2
+CTC003,1,FFPE_CTC003,lane1,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13974092_1.fastq.gz,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13974092_2.fastq.gz
+CTC003,0,PBMC_CTC003,lane1,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13973706_1.fastq.gz,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13973706_2.fastq.gz
+CTC003,1,CTC003-0,lane1,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13973815_1.fastq.gz,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13973815_2.fastq.gz
+CTC003,1,CTC003-15,lane1,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13973816_1.fastq.gz,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13973816_2.fastq.gz
+CTC003,1,CTC003-2,lane1,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13973817_1.fastq.gz,/Users/cnmason/Documents/personal/CV/gt_molecular/fastq/SRR13973817_2.fastq.gz
